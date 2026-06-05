@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-lora-helpers"
+version = "0.1.0"
+description = "ComfyUI nodes for LoRA training evaluation — XY grid sampling across checkpoints and prompts"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "shommey" }]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/shommey/comfyui-lora-helpers"
+
+[tool.comfy]
+PublisherId = "shommey"
+DisplayName = "LoRA Helpers"
